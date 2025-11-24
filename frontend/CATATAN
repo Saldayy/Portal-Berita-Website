@@ -1,0 +1,24 @@
+<!-- import React from "react";
+
+export default function HomePage() {
+  return (
+    <div className="bg-black min-h-screen text-white">
+      {/* Banner Top ONLY */}
+     <div className="w-full flex justify-center py-3" style={{ backgroundColor: "#545658" }}>
+        <div className="w-[480px] bg-white rounded p-3 flex flex-col items-center">
+          {/* Ganti banner dengan gambar dan link */}
+         
+        </div>
+      </div>
+    </div>
+  );
+}
+
+
+ <div className="w-full flex justify-center py-10">
+            <div className="w-[1200px] text-left relative">
+              {/* Absolute element di atas grid atau foto */}
+              <div className="absolute top-0 left-0 z-10 px-4 py-2">
+                <span className="bg-black bg-opacity-70 text-white text-xs px-3 py-1 rounded">
+                  SPECIAL BADGE
+                </span> -->

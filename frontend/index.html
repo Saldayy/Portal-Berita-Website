@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Winni Code News</title>
+    <script>
+      // Inisialisasi theme sebelum React render untuk mencegah flash
+      (function() {
+        const theme = localStorage.getItem('theme');
+        const html = document.documentElement;
+        
+        // Hapus class dark jika ada
+        html.classList.remove('dark');
+        
+        // Tambahkan class dark jika theme adalah dark atau preferensi sistem adalah dark
+        if (theme === 'dark' || (!theme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          html.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
+
